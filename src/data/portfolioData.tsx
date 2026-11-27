@@ -141,7 +141,7 @@ export const PROJECTS: ProjectItem[] = [
       "Stripe",
     ],
 
-    image: "",
+    image: "/projects/equipment-rental.webp",
 
     challenges: [
       "Coordinating authentication and role-based permissions across customer, equipment owner, and administrator workflows.",
