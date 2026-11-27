@@ -122,6 +122,45 @@ export const SKILL_GROUPS: SkillGroup[] = [
 
 export const PROJECTS: ProjectItem[] = [
   {
+    id: "equipment-rental",
+    name: "Equipment Rental Marketplace",
+    tagline: "Browse, list, and rent equipment through one platform.",
+
+    description:
+      "A full-stack marketplace where customers can discover and book equipment, owners can create and manage listings, and administrators can review equipment and manage platform activity. Includes role-based access control and Stripe-powered rental payments.",
+
+    stack: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Better Auth",
+      "Stripe",
+    ],
+
+    image: "",
+
+    challenges: [
+      "Coordinating authentication and role-based permissions across customer, equipment owner, and administrator workflows.",
+      "Handling Stripe Checkout completion through webhooks and synchronizing payment status with rental bookings.",
+    ],
+
+    improvements: [
+      "Expand automated testing for booking, authorization, and payment workflows.",
+      "Continue improving application performance and the rental experience.",
+    ],
+
+    liveUrl: "https://equipment-client-umber.vercel.app/",
+    clientRepoUrl: "https://github.com/Soha-Tabassom-Supre/equipment_client",
+    serverRepoUrl: "https://github.com/Soha-Tabassom-Supre/equipment_backend",
+    featured: true,
+  },
+
+
+  {
     id: "uddog",
     name: "Uddog",
     tagline: "Small actions. Shared impact.",
