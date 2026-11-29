@@ -36,11 +36,12 @@ export default function Hero() {
           </a>
 
           <a
-            href="/resume.pdf"
-            download="Soha-Tabassom-Supre-Resume.pdf"
+            href="https://drive.google.com/file/d/1FSp2CLwSKqUdV2nDHSUPHDnnFRutvYz6/view?usp=sharing"
+            target="_blank"
+            rel="noopener noreferrer"
             className="rounded-lg border border-[#253d63] px-6 py-3 text-sm font-semibold text-[#253d63] transition-colors hover:bg-[#253d63] hover:text-white"
           >
-            Download Resume
+            View Resume
           </a>
 
           <a
