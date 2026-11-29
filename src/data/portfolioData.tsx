@@ -170,7 +170,7 @@ export const PROJECTS: ProjectItem[] = [
 
     stack: ["Next.js", "TypeScript", "Express.js", "MongoDB", "Better Auth"],
 
-    image: "/projects/uddog.png",
+    image: "/projects/Uddog.png",
 
     challenges: [
       "Integrating authentication between the Next.js frontend and separate Express backend.",
@@ -197,7 +197,7 @@ export const PROJECTS: ProjectItem[] = [
 
     stack: ["Next.js", "Better Auth", "Neon PostgreSQL"],
 
-    image: "/projects/bazar-dor.png",
+    image: "/projects/Bazar-dor.png",
 
     challenges: [
       "Integrating authentication with the application.",
