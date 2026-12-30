@@ -1,39 +1,19 @@
-const skillGroups = [
-  {
-    title: "Programming Languages",
-    description: "Languages I use for problem-solving and development.",
-    skills: ["C++", "JavaScript", "TypeScript", "Python"],
-  },
-  {
-    title: "Frontend Development",
-    description: "Building responsive and interactive user interfaces.",
-    skills: ["HTML", "CSS", "React", "Next.js", "Tailwind CSS"],
-  },
-  {
-    title: "Backend Development",
-    description: "Working with server-side logic and APIs.",
-    skills: ["Node.js", "Express.js", "REST APIs", "Better Auth"],
-  },
-  {
-    title: "Databases",
-    description: "Storing, querying, and managing application data.",
-    skills: ["MongoDB", "PostgreSQL", "MySQL"],
-  },
-  {
-    title: "Tools & Platforms",
-    description: "Tools I use in my development workflow.",
-    skills: ["Git", "GitHub", "VS Code", "Postman"],
-  },
-  {
-    title: "Computer Science",
-    description: "Core foundations I continue to practice.",
-    skills: [
-      "Data Structures & Algorithms",
-      "Object-Oriented Programming",
-      "Problem Solving",
-    ],
-  },
-];
+import { SKILL_GROUPS } from "@/data/portfolioData";
+
+const groupDescriptions: Record<string, string> = {
+  "Programming Languages":
+    "Languages used in coursework, programming practice, and application development.",
+  "Frontend Development":
+    "Building responsive interfaces and interactive web experiences.",
+  "Backend & APIs":
+    "Developing server-side functionality, authentication, and API integrations.",
+  Databases:
+    "Working with relational databases and document-based data storage.",
+  "Tools & Platforms":
+    "Tools and services used to build, test, and manage projects.",
+  "Computer Science":
+    "Core programming concepts and problem-solving foundations.",
+};
 
 export default function Skills() {
   return (
