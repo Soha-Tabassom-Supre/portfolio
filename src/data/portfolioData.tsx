@@ -143,7 +143,7 @@ export const PROJECTS: ProjectItem[] = [
       "SSLCommerz",
     ],
 
-    image: "",
+    image: "/projects/pixelmart-homepage.webp",
 
     challenges: [
       "Implementing role-based authentication and authorization for buyers, sellers, and administrators.",
