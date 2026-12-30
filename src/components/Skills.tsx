@@ -35,17 +35,17 @@ export default function Skills() {
         </div>
 
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {skillGroups.map((group) => (
+          {SKILL_GROUPS.map((group) => (
             <div
-              key={group.title}
+              key={group.category}
               className="rounded-xl border border-[#e8e5de] bg-white p-6 transition-shadow hover:shadow-md"
             >
               <h3 className="text-lg font-semibold text-[#253d63]">
-                {group.title}
+                {group.category}
               </h3>
 
               <p className="mt-2 min-h-12 text-sm leading-6 text-[#8991a0]">
-                {group.description}
+                {groupDescriptions[group.category] ?? "Skills and technologies I use in my development work."}
               </p>
 
               <div className="mt-5 flex flex-wrap gap-2">
