@@ -122,6 +122,50 @@ export const SKILL_GROUPS: SkillGroup[] = [
 
 export const PROJECTS: ProjectItem[] = [
   {
+    id: "pixelmart",
+    name: "PixelMart",
+    tagline: "A marketplace for digital creators and digital products.",
+
+    description:
+      "A full-stack multi-vendor digital products marketplace where buyers can discover, purchase, review, and download digital products, while sellers can manage products and track earnings. The platform includes role-based dashboards, product moderation, secure digital file storage, shopping cart, order management, and SSLCommerz payment integration.",
+
+    stack: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Framer Motion",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Better Auth",
+      "Supabase",
+      "SSLCommerz",
+    ],
+
+    image: "",
+
+    challenges: [
+      "Implementing role-based authentication and authorization for buyers, sellers, and administrators.",
+      "Managing secure digital product uploads and download permissions using Supabase Storage.",
+      "Integrating SSLCommerz payment processing and synchronizing payment status with orders.",
+      "Building product moderation, seller management, and separate dashboards backed by database data.",
+    ],
+
+    improvements: [
+      "Complete frontend integration and refine responsive user experiences.",
+      "Expand end-to-end testing for payment and download workflows.",
+      "Implement the planned AI-powered product recommendation feature.",
+    ],
+
+    liveUrl: "https://pixelmart-client-delta.vercel.app/",
+    clientRepoUrl: "https://github.com/Soha-Tabassom-Supre/pixelmart-client",
+    serverRepoUrl: "https://github.com/Soha-Tabassom-Supre/pixelmart-server",
+    featured: true,
+  },
+
+  
+  {
     id: "equipment-rental",
     name: "Equipment Rental Marketplace",
     tagline: "Browse, list, and rent equipment through one platform.",
