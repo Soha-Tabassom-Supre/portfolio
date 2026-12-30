@@ -95,27 +95,27 @@ export const PROFILE = {
 export const SKILL_GROUPS: SkillGroup[] = [
   {
     category: "Programming Languages",
-    skills: ["C++", "JavaScript", "TypeScript", "Python"],
+    skills: ["C", "C++", "Java", "JavaScript", "TypeScript", "Python"],
   },
   {
     category: "Frontend Development",
     skills: ["HTML", "CSS", "React", "Next.js", "Tailwind CSS", "DaisyUI"],
   },
   {
-    category: "Backend Development",
-    skills: ["Node.js", "Express.js", "REST APIs", "Better Auth"],
+    category: "Backend & APIs",
+    skills: ["Node.js", "Express.js", "REST APIs", "Better Auth", "JWT"],
   },
   {
     category: "Databases",
-    skills: ["MongoDB", "PostgreSQL", "MySQL"],
+    skills: ["SQL", "MongoDB", "PostgreSQL", "MySQL"],
   },
   {
     category: "Tools & Platforms",
-    skills: ["Git", "GitHub", "VS Code" ],
+    skills: ["Git", "GitHub", "VS Code", "Postman", "Supabase"],
   },
   {
     category: "Computer Science",
-    skills: ["Data Structures", "Algorithms", "Competitive Programming"],
+    skills: ["Data Structures & Algorithms", "Object-Oriented Programming", "Problem Solving", "Competitive Programming"],
   },
 ];
 
