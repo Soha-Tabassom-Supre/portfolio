@@ -36,7 +36,7 @@ export default function Hero() {
           </a>
 
           <a
-            href="https://drive.google.com/file/d/1FSp2CLwSKqUdV2nDHSUPHDnnFRutvYz6/view?usp=sharing"
+            href="https://drive.google.com/file/d/1HFRVMjgsp7P3mdIcijDPpoHp2ViJ-C7X/view?usp=drive_link"
             target="_blank"
             rel="noopener noreferrer"
             className="rounded-lg border border-[#253d63] px-6 py-3 text-sm font-semibold text-[#253d63] transition-colors hover:bg-[#253d63] hover:text-white"
